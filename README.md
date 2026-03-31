@@ -1,15 +1,35 @@
 #
 conda config --add channels defaults
-conda config --add channels conda-forge
 conda config --add channels bioconda
+conda config --add channels conda-forge
+conda config --set channel_priority strict
 # Tạo môi trường tên là 'qc'
-conda create -n qc -c bioconda -c conda-forge fastp fastqc -y
-# Kích hoạt để sử dụng
-conda activate qc
+conda create -n QC fastp fastqc -y
+# Kiểm tra 
+conda activate QC
+fastp --version
+fastqc --version
 # Tạo môi trường tên là 'assembly'
-conda create -n assembly -c bioconda -c ceonda-forge spades busco quast -y
-# Kích hoạt
-conda activate assembly
+conda create -n Assembly spades busco quast -y
+# Kiểm tra 
+conda activate Assembly
+spades.py --version
+busco --version
+quast.py --version
+# RGI
+conda create -n env_rgi rgi -y
+# Kiểm tra 
+conda activate env_rgi
+rgi main --version
+# Prokka 
+conda create -n env_prokka prokka -y
+# Kiểm tra 
+conda activate env_prokka
+prokka --
+# Virulencefinder 
+conda create -n env_virulence virulencefinder -y
+# Kiểm tra 
+
 # Tạo môi trường tên là 'anno'
 conda create -n anno -c bioconda -c conda-forge prokka rgi virulencefinder -y
 # Kích hoạt
@@ -25,34 +45,18 @@ conda install -c bioconda -c conda-forge virulencefinder -y
 # Kiểm tra virulencefinder
 virulencefinder.py --version
 
-
-## Bioinformatics Tool Setup Guide (Conda)
-## 0. Configure Conda Channels
-Set up the necessary channels to ensure all packages are found:
-conda config --add channels defaults
-conda config --add channels conda-forge
-conda config --add channels bioconda
-# Quality Control Environment (qc)
-Create Environment:
-conda create -n qc -c bioconda -c conda-forge fastp fastqc -y
-# Activation & Verification:
-conda activate qc
-fastp --version
-fastqc --version
-# Assembly & Evaluation Environment (assembly)
-# Create Environment
-conda create -n assembly -c bioconda -c conda-forge spades busco quast -y
-# Activation & Verification:
-conda activate assembly
-spades.py --version
-quast.py --version
-busco --version
-# Annotation & Analysis Environment (anno)
-# Create Environment
-conda create -n anno -c bioconda -c conda-forge prokka rgi virulencefinder -y
-# Activation & Verification
-prokka --version
-rgi main --version
-virulencefinder.py --version
-# Note: If VirulenceFinder is not found, reinstall it within the environment:
-conda install -c bioconda -c conda-forge virulencefinder -y
+# Project s.aureus
+# Tạo và di chuyển vào thư mục 
+mkdir project_s.aureus
+cd project_s.aureus
+# Tạo thư mục script, data, result 
+mkdir script
+mkdir data
+mkdir result
+# Di chuyển vào thư mục scirpt
+cd script
+# Tạo file trong scirpt 
+touch down.sh fastp.sh fastqc.sh assembly.sh busco.sh quast.sh prokka.sh rgi.sh virulence.sh
+# Di chuyển sang thư mục data
+cd ../data
+# Upload data đã tải vào thư mục data

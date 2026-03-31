@@ -1,0 +1,25 @@
+[17:42:19] This is prokka 1.13
+[17:42:19] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[17:42:19] Homepage is https://github.com/tseemann/prokka
+[17:42:19] Local time is Mon Mar 30 17:42:19 2026
+[17:42:19] You are codespace
+[17:42:19] Operating system is linux
+[17:42:19] You have BioPerl 1.007002
+[17:42:19] System has 2 cores.
+[17:42:19] Will use maximum of 2 cores.
+[17:42:19] Annotating as >>> Bacteria <<<
+[17:42:19] Generating locus_tag from '/workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/contigs.fasta' contents.
+[17:42:19] Setting --locustag AFAHGPPI from MD5 afa10992971582b620337da14fb6bac1
+[17:42:19] Re-using existing --outdir /workspaces/Project-bioinformatic_01/Project_S.pne/result/prokka
+[17:42:19] Using filename prefix: DRR189357.XXX
+[17:42:19] Setting HMMER_NCPU=1
+[17:42:19] Writing log to: /workspaces/Project-bioinformatic_01/Project_S.pne/result/prokka/DRR189357.log
+[17:42:19] Command: /opt/conda/envs/env_prokka/bin/prokka /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/contigs.fasta --outdir /workspaces/Project-bioinformatic_01/Project_S.pne/result/prokka --prefix DRR189357 --cpus 2 --force --usegenus
+[17:42:19] Appending to PATH: /opt/conda/envs/env_prokka/bin
+[17:42:19] Looking for 'aragorn' - found /opt/conda/envs/env_prokka/bin/aragorn
+[17:42:19] Determined aragorn version is 1.2
+[17:42:19] Looking for 'barrnap' - found /opt/conda/envs/env_prokka/bin/barrnap
+[17:42:19] Determined barrnap version is 0.9
+[17:42:19] Looking for 'blastp' - found /opt/conda/envs/env_prokka/bin/blastp
+[17:42:19] Determined blastp version is 2.16
+[17:42:19] Prokka needs blastp 2.2 or higher. Please upgrade and try again.

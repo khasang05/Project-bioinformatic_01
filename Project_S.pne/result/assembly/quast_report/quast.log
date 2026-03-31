@@ -1,0 +1,67 @@
+/opt/conda/bin/quast /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/contigs.fasta -o /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/
+
+Version: 5.3.0
+
+System information:
+  OS: Linux-6.8.0-1044-azure-x86_64-with-glibc2.39 (linux_64)
+  Python version: 3.12.3
+  CPUs number: 2
+
+Started: 2026-03-30 17:23:00
+
+Logging to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/quast.log
+NOTICE: Output directory already exists and looks like a QUAST output dir. Existing results can be reused (e.g. previously generated alignments)!
+NOTICE: Maximum number of threads is set to 1 (use --threads option to set it manually)
+
+CWD: /workspaces/Project-bioinformatic_01/Project_S.pne/data
+Main parameters: 
+  MODE: default, threads: 1, min contig length: 500, min alignment length: 65, min alignment IDY: 95.0, \
+  ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+Contigs:
+  Pre-processing...
+  /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/contigs.fasta ==> contigs
+
+2026-03-30 17:23:03
+Running Basic statistics processor...
+  Contig files: 
+    contigs
+  Calculating N50 and L50...
+    contigs, N50 = 38547, L50 = 19, auN = 37904.7, Total length = 1991537, GC % = 39.83, # N's per 100 kbp =  0.00
+  Drawing Nx plot...
+    saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/basic_stats/Nx_plot.pdf
+  Drawing cumulative plot...
+    saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/basic_stats/cumulative_plot.pdf
+  Drawing GC content plot...
+    saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/basic_stats/GC_content_plot.pdf
+  Drawing contigs GC content plot...
+    saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/basic_stats/contigs_GC_content_plot.pdf
+  Drawing Coverage histogram (bin size: 4x)...
+    saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/basic_stats/coverage_histogram.pdf
+  Drawing contigs coverage histogram (bin size: 4x)...
+    saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/basic_stats/contigs_coverage_histogram.pdf
+Done.
+
+NOTICE: Genes are not predicted by default. Use --gene-finding or --glimmer option to enable it.
+
+2026-03-30 17:23:05
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 2: Creating PDF with all tables and plots...
+  2 of 2: Creating Icarus viewers...
+Done
+
+2026-03-30 17:23:06
+RESULTS:
+  Text versions of total report are saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/report.html
+  PDF version (tables and plots) is saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/report.pdf
+  Icarus (contig browser) is saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/icarus.html
+  Log is saved to /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/quast_report/quast.log
+
+Finished: 2026-03-30 17:23:06
+Elapsed time: 0:00:05.957599
+NOTICEs: 3; WARNINGs: 0; non-fatal ERRORs: 0
+
+Thank you for using QUAST!

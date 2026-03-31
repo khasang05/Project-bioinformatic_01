@@ -1,0 +1,127 @@
+- STAGE: Before start
+  args: []
+  config_dir: ''
+  del_after: []
+  output_files: []
+  path: 'true'
+  short_name: before_start
+- STAGE: Assembling
+  args: []
+  config_dir: ''
+  del_after: []
+  output_files: []
+  path: 'true'
+  short_name: as_start
+- STAGE: K21
+  args:
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K21/configs/config.info
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K21/configs/isolate_mode.info
+  config_dir: K21
+  del_after: []
+  output_files: []
+  path: /opt/conda/bin/spades-core
+  short_name: k21
+- STAGE: K33
+  args:
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K33/configs/config.info
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K33/configs/isolate_mode.info
+  config_dir: K33
+  del_after: []
+  output_files: []
+  path: /opt/conda/bin/spades-core
+  short_name: k33
+- STAGE: K55
+  args:
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K55/configs/config.info
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K55/configs/isolate_mode.info
+  config_dir: K55
+  del_after: []
+  output_files: []
+  path: /opt/conda/bin/spades-core
+  short_name: k55
+- STAGE: K77
+  args:
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K77/configs/config.info
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K77/configs/isolate_mode.info
+  config_dir: K77
+  del_after: []
+  output_files: []
+  path: /opt/conda/bin/spades-core
+  short_name: k77
+- STAGE: K99
+  args:
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K99/configs/config.info
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K99/configs/isolate_mode.info
+  config_dir: K99
+  del_after: []
+  output_files: []
+  path: /opt/conda/bin/spades-core
+  short_name: k99
+- STAGE: K127
+  args:
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/configs/config.info
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/configs/isolate_mode.info
+  config_dir: K127
+  del_after: []
+  output_files: []
+  path: /opt/conda/bin/spades-core
+  short_name: k127
+- STAGE: Copy files
+  args:
+  - /opt/conda/share/spades/spades_pipeline/scripts/copy_files.py
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/before_rr.fasta
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/before_rr.fasta
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/assembly_graph_after_simplification.gfa
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/assembly_graph_after_simplification.gfa
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/final_contigs.fasta
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/contigs.fasta
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/first_pe_contigs.fasta
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/first_pe_contigs.fasta
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/strain_graph.gfa
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/strain_graph.gfa
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/scaffolds.fasta
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/scaffolds.fasta
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/scaffolds.paths
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/scaffolds.paths
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/assembly_graph_with_scaffolds.gfa
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/assembly_graph_with_scaffolds.gfa
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/assembly_graph.fastg
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/assembly_graph.fastg
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/K127/final_contigs.paths
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/contigs.paths
+  config_dir: ''
+  del_after:
+  - .bin_reads
+  - tmp/spades_h5g7dabp
+  output_files: []
+  path: /home/codespace/.python/current/bin/python3
+  short_name: copy_files
+- STAGE: Assembling
+  args: []
+  config_dir: ''
+  del_after: []
+  output_files: []
+  path: 'true'
+  short_name: as_finish
+- STAGE: Breaking scaffolds
+  args:
+  - /opt/conda/share/spades/spades_pipeline/scripts/breaking_scaffolds_script.py
+  - --result_scaffolds_filename
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/scaffolds.fasta
+  - --misc_dir
+  - /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/misc
+  - --threshold_for_breaking_scaffolds
+  - '3'
+  config_dir: ''
+  del_after: []
+  output_files: []
+  path: /home/codespace/.python/current/bin/python3
+  short_name: bs
+- STAGE: Terminate
+  args: []
+  config_dir: ''
+  del_after:
+  - configs
+  output_files: []
+  path: 'true'
+  short_name: terminate

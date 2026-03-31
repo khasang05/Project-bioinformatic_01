@@ -1,0 +1,32 @@
+Command line: /opt/conda/bin/spades.py	-s	/workspaces/Project-bioinformatic_01/Project_S.pne/result/DRR189357_clean.fastq.gz	-o	/workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly	--isolate	
+
+System information:
+  SPAdes version: 4.0.0
+  Python version: 3.12.1
+  OS: Linux-6.8.0-1044-azure-x86_64-with-glibc2.39
+
+Output dir: /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly
+Mode: ONLY assembling (without read error correction)
+Debug mode is turned OFF
+
+Dataset parameters:
+  Isolate mode
+  Reads:
+    Library number: 1, library type: single
+      left reads: not specified
+      right reads: not specified
+      interlaced reads: not specified
+      single reads: ['/workspaces/Project-bioinformatic_01/Project_S.pne/result/DRR189357_clean.fastq.gz']
+      merged reads: not specified
+Assembly parameters:
+  k: automatic selection based on read length
+  Repeat resolution is enabled
+  Mismatch careful mode is turned OFF
+  MismatchCorrector will be SKIPPED
+  Coverage cutoff is turned OFF
+  Assembly graph output will use GFA v1.2 format
+Other parameters:
+  Dir for temp files: /workspaces/Project-bioinformatic_01/Project_S.pne/result/assembly/tmp
+  Threads: 16
+  Memory limit (in Gb): 7
+
